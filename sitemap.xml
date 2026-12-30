@@ -24,4 +24,28 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://zeliha-nails.nl/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://zeliha-nails.nl/"/>
   </url>
+  <url>
+    <loc>https://zeliha-nails.nl/zeliha-beauty/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://zeliha-nails.nl/zeliha-beauty/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zeliha-nails.nl/en/zeliha-beauty/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zeliha-nails.nl/tr/zeliha-beauty/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zeliha-nails.nl/zeliha-beauty/"/>
+  </url>
+  <url>
+    <loc>https://zeliha-nails.nl/en/zeliha-beauty/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://zeliha-nails.nl/zeliha-beauty/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zeliha-nails.nl/en/zeliha-beauty/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zeliha-nails.nl/tr/zeliha-beauty/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zeliha-nails.nl/zeliha-beauty/"/>
+  </url>
+  <url>
+    <loc>https://zeliha-nails.nl/tr/zeliha-beauty/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://zeliha-nails.nl/zeliha-beauty/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zeliha-nails.nl/en/zeliha-beauty/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://zeliha-nails.nl/tr/zeliha-beauty/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zeliha-nails.nl/zeliha-beauty/"/>
+  </url>
 </urlset>
