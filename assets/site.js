@@ -138,7 +138,7 @@ document.querySelectorAll(".js-online").forEach(a => { a.href = BOEKEN_URL; a.ta
    opgeslagen: hij opent WhatsApp of het mailprogramma van de klant
    met een ingevuld bericht aan onderstaand nummer / e-mailadres.
    ============================================================ */
-const WHATSAPP_NR = "31623543665";
+const WHATSAPP_NR = "31627134043";
 const AFSPRAAK_MAIL = "info@zelihabeauty.nl";
 
 const FORMULIER = {
