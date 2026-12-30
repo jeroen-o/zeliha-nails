@@ -11,7 +11,6 @@ const BEHANDELINGEN = [
   {naam:"Gellak", id:"gellak", foto:"gellak.jpg", tekst:"Wekenlang glanzende nagels zonder beschadigingen. Gellak wordt dun op je eigen nagel aangebracht en is direct droog."},
   {naam:"BIAB", id:"biab", foto:"biab.jpg", tekst:"Builder in a Bottle geeft je natuurlijke nagel extra stevigheid, zodat je eigen nagels mooi kunnen groeien."},
   {naam:"Gelnagels", id:"gelnagels", foto:"gelnagels.jpg", tekst:"Een verlenging of versteviging met gel, in de vorm en lengte die bij jou past. Soepel, sterk en natuurlijk."},
-  {naam:"Acrylnagels", id:"acryl", foto:"acryl.jpg", tekst:"Stevige, strakke nagels met een lange houdbaarheid. Ideaal als je van lengte en een uitgesproken vorm houdt."},
   {naam:"Nail Art", id:"nailart", foto:"nailart.jpg", tekst:"Van een subtiele French of babyboomer tot een uniek ontwerp met steentjes, chrome of handgeschilderde details."},
   {naam:"Manicure", id:"manicure", foto:"manicure.jpg", tekst:"Vijlen, nagelriemen verzorgen en een voedende afwerking voor zachte handen en gezonde, verzorgde nagels."}
 ];
@@ -29,10 +28,6 @@ const AANBOD = [
   {groep:"Gelnagels", items:[
     {naam:"Nieuwe set gel"},
     {naam:"Opvullen gel", toelichting:"binnen 3-4 weken"}
-  ]},
-  {groep:"Acrylnagels", items:[
-    {naam:"Nieuwe set acryl"},
-    {naam:"Opvullen acryl", toelichting:"binnen 3-4 weken"}
   ]},
   {groep:"Manicure", items:[
     {naam:"Manicure"},
@@ -55,7 +50,7 @@ const AANBOD = [
    ============================================================ */
 const DATA = {
   en: {
-    "Gellak":"Gel polish", "Gelnagels":"Gel nails", "Acrylnagels":"Acrylic nails", "Extra's":"Extras",
+    "Gellak":"Gel polish", "Gelnagels":"Gel nails", "Extra's":"Extras",
     "Wekenlang glanzende nagels zonder beschadigingen. Gellak wordt dun op je eigen nagel aangebracht en is direct droog.":"Glossy nails for weeks without chipping. Gel polish is applied thinly to your own nail and is dry straight away.",
     "Builder in a Bottle geeft je natuurlijke nagel extra stevigheid, zodat je eigen nagels mooi kunnen groeien.":"Builder in a Bottle gives your natural nail extra strength, so your own nails can grow beautifully.",
     "Een verlenging of versteviging met gel, in de vorm en lengte die bij jou past. Soepel, sterk en natuurlijk.":"An extension or overlay in gel, in the shape and length that suits you. Flexible, strong and natural.",
@@ -64,12 +59,12 @@ const DATA = {
     "Vijlen, nagelriemen verzorgen en een voedende afwerking voor zachte handen en gezonde, verzorgde nagels.":"Filing, cuticle care and a nourishing finish for soft hands and healthy, well-groomed nails.",
     "Gellak French":"French gel polish", "Gellak verwijderen":"Gel polish removal",
     "BIAB nieuwe set":"BIAB new set", "BIAB nabehandeling":"BIAB infill", "binnen 3-4 weken":"within 3-4 weeks",
-    "Nieuwe set gel":"New set gel", "Opvullen gel":"Gel infill", "Nieuwe set acryl":"New set acrylic", "Opvullen acryl":"Acrylic infill",
+    "Nieuwe set gel":"New set gel", "Opvullen gel":"Gel infill",
     "Manicure met gellak":"Manicure with gel polish", "Nail art":"Nail art", "per nagel":"per nail",
     "Nagelreparatie":"Nail repair", "Kunstnagels verwijderen":"Removal of artificial nails"
   },
   tr: {
-    "Gellak":"Kalıcı oje", "Gelnagels":"Jel tırnak", "Acrylnagels":"Akrilik tırnak", "Manicure":"Manikür", "Extra's":"Ekstralar",
+    "Gellak":"Kalıcı oje", "Gelnagels":"Jel tırnak", "Manicure":"Manikür", "Extra's":"Ekstralar",
     "Wekenlang glanzende nagels zonder beschadigingen. Gellak wordt dun op je eigen nagel aangebracht en is direct droog.":"Haftalarca parlak kalan, soyulmayan tırnaklar. Kalıcı oje kendi tırnağınıza ince bir kat olarak uygulanır ve hemen kurur.",
     "Builder in a Bottle geeft je natuurlijke nagel extra stevigheid, zodat je eigen nagels mooi kunnen groeien.":"Builder in a Bottle doğal tırnağınıza ekstra dayanıklılık verir; böylece kendi tırnaklarınız sağlıklı şekilde uzar.",
     "Een verlenging of versteviging met gel, in de vorm en lengte die bij jou past. Soepel, sterk en natuurlijk.":"Size uygun şekil ve uzunlukta jel ile uzatma veya güçlendirme. Esnek, sağlam ve doğal.",
@@ -78,7 +73,7 @@ const DATA = {
     "Vijlen, nagelriemen verzorgen en een voedende afwerking voor zachte handen en gezonde, verzorgde nagels.":"Törpüleme, tırnak eti bakımı ve besleyici bir bitiş; yumuşak eller ve sağlıklı, bakımlı tırnaklar için.",
     "Gellak French":"French kalıcı oje", "Gellak verwijderen":"Kalıcı oje çıkarma",
     "BIAB nieuwe set":"BIAB yeni set", "BIAB nabehandeling":"BIAB dolgu", "binnen 3-4 weken":"3-4 hafta içinde",
-    "Nieuwe set gel":"Jel yeni set", "Opvullen gel":"Jel dolgu", "Nieuwe set acryl":"Akrilik yeni set", "Opvullen acryl":"Akrilik dolgu",
+    "Nieuwe set gel":"Jel yeni set", "Opvullen gel":"Jel dolgu",
     "Manicure met gellak":"Kalıcı ojeli manikür", "Nail art":"Nail art", "per nagel":"tırnak başına",
     "Nagelreparatie":"Tırnak tamiri", "Kunstnagels verwijderen":"Takma tırnak çıkarma"
   }
